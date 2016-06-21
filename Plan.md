@@ -8,6 +8,7 @@ High-level goals
   - Carbon numbers for metabolites
   - Atom (carbon) transitions
   - Which metabolites are clickable and which ones are measurable
+- [mockup](https://www.dropbox.com/s/kesg54fit4bx8g5/mockup.pdf?dl=0)
 
 Development priorities
 
