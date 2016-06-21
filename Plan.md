@@ -1,0 +1,16 @@
+Understanding the intricacies of metabolism is the central focus for many diseases, particularly cancer. Pathways, reactions, and fluxes are key factors to consider when modeling the outcome and preventability of metabolic diseases. However, an important and underrepresented aspect is the atom transitions between reactions. These transitions are characteristic of cancer metabolism and are tell­tale signals of co­factor behavior, particularly when looking at the transition of hydrogen between metabolites and co­factors. The current model is under several assumptions: the TCA cycle goes through one cycle, the Pentose Phosphate Pathway has a linear path, the ambiguous fates of specific atoms are not considered (one fate is chosen), and the mammalian cell is represented by carbon transitions of three pathways (Glycolysis, TCA cycle, and Pentose Phosphate Pathway).
+
+High-level goals
+
+- Represent carbons with circles
+  - some inspiration: https://github.com/escher/escher-demo/tree/gh-pages/structures
+- Establish data structures with the following content:
+  - Carbon numbers for metabolites
+  - 
+
+Development priorities
+
+- Look through a few D3.js tutorials
+- Refresher of SVG syntax
+- Start with this map: `RECON1.Glycolysis TCA PPP.json`
+
