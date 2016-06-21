@@ -14,4 +14,6 @@ Development priorities
 - Look through a few D3.js tutorials
 - Refresher of SVG syntax
 - Start with this map: [`RECON1.Glycolysis TCA PPP.json`](https://raw.githubusercontent.com/escher/escher.github.io/master/1-0-0/5/maps/Homo%20sapiens/RECON1.Glycolysis%20TCA%20PPP.json)
+- Start by forking the [structures demo](https://github.com/escher/escher-demo/tree/gh-pages/structures)
+- Play around with [escher-test](https://github.com/escher/escher-test), webpack, babel, ES6, etc.
 
