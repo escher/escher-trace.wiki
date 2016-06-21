@@ -8,7 +8,7 @@ High-level goals
   - Carbon numbers for metabolites
   - Atom (carbon) transitions
   - Which metabolites are clickable and which ones are measurable
-- [mockup](https://www.dropbox.com/s/kesg54fit4bx8g5/mockup.pdf?dl=0)
+- initial [mockup](https://www.dropbox.com/s/kesg54fit4bx8g5/mockup.pdf?dl=0)
 
 Development priorities
 
@@ -17,4 +17,5 @@ Development priorities
 - Start with this map: [`RECON1.Glycolysis TCA PPP.json`](https://raw.githubusercontent.com/escher/escher.github.io/master/1-0-0/5/maps/Homo%20sapiens/RECON1.Glycolysis%20TCA%20PPP.json)
 - Start by forking the [structures demo](https://github.com/escher/escher-demo/tree/gh-pages/structures)
 - Play around with [escher-test](https://github.com/escher/escher-test), webpack, babel, ES6, etc.
+- Put together a nice set of mockups and run them by the tracing experts
 
