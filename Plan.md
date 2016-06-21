@@ -23,3 +23,7 @@ Inspiration
 
 - https://github.com/d3/d3/wiki/Gallery
 - https://www.omix-visualization.com/examples/timedependent2.jsp#sthash.l8ur4IQH.dpbs
+
+Style guide
+
+- http://standardjs.com/
