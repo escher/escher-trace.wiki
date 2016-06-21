@@ -6,7 +6,7 @@ High-level goals
   - some inspiration: https://github.com/escher/escher-demo/tree/gh-pages/structures
 - Establish data structures with the following content:
   - Carbon numbers for metabolites
-  - 
+  - Atom (carbon) transitions
 
 Development priorities
 
