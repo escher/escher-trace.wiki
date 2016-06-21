@@ -7,6 +7,7 @@ High-level goals
 - Establish data structures with the following content:
   - Carbon numbers for metabolites
   - Atom (carbon) transitions
+  - Which metabolites are clickable and which ones are measurable
 
 Development priorities
 
