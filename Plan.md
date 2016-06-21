@@ -19,3 +19,7 @@ Development priorities
 - Play around with [escher-test](https://github.com/escher/escher-test), webpack, babel, ES6, etc.
 - Put together a nice set of mockups and run them by the tracing experts
 
+Inspiration
+
+- https://github.com/d3/d3/wiki/Gallery
+- https://www.omix-visualization.com/examples/timedependent2.jsp#sthash.l8ur4IQH.dpbs
