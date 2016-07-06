@@ -4,20 +4,21 @@ High-level goals
 
 - Represent carbons with circles
   - some inspiration: https://github.com/escher/escher-demo/tree/gh-pages/structures
-- Establish data structures with the following content:
-  - Carbon numbers for metabolites
-  - Atom (carbon) transitions
-  - Which metabolites are clickable and which ones are measurable
+- Establish data structures with the following content. At first, 1 JSON file with this info:
+  - [ ] Carbon numbers for metabolites
+  - [ ] Atom (carbon) transitions
+  - [ ] Which metabolites are clickable and which ones are measurable
+  - Based on doc: https://docs.google.com/document/d/113XzkAclohIjc585FO-mKbvCgu5WVgXolY8XQ_Ir5Ro/edit?usp=sharing
 - initial [mockup](https://www.dropbox.com/s/kesg54fit4bx8g5/mockup.pdf?dl=0)
 
 Development priorities
 
-- Look through a few D3.js tutorials
-- Refresher of SVG syntax
-- Start with this map: [`RECON1.Glycolysis TCA PPP.json`](https://raw.githubusercontent.com/escher/escher.github.io/master/1-0-0/5/maps/Homo%20sapiens/RECON1.Glycolysis%20TCA%20PPP.json)
-- Start by forking the [structures demo](https://github.com/escher/escher-demo/tree/gh-pages/structures)
+- [x] Look through a few D3.js tutorials
+- [x] Refresher of SVG syntax
+- [ ] Start with this map: [`RECON1.Glycolysis TCA PPP.json`](https://raw.githubusercontent.com/escher/escher.github.io/master/1-0-0/5/maps/Homo%20sapiens/RECON1.Glycolysis%20TCA%20PPP.json)
+- [ ] Start by forking the [structures demo](https://github.com/escher/escher-demo/tree/gh-pages/structures)
+- [ ] Put together a nice set of mockups and run them by the tracing experts
 - [later: Play around with [escher-test](https://github.com/escher/escher-test), webpack, babel, ES6, etc.]
-- Put together a nice set of mockups and run them by the tracing experts
 
 Inspiration
 
