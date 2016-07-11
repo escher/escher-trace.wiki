@@ -9,6 +9,7 @@ High-level goals
   - [ ] Atom (carbon) transitions
   - [ ] Which metabolites are clickable and which ones are measurable
   - Based on doc: https://docs.google.com/document/d/113XzkAclohIjc585FO-mKbvCgu5WVgXolY8XQ_Ir5Ro/edit?usp=sharing
+    - [ ] parse this doc and make it JSON (see example in the doc)
 - initial [mockup](https://www.dropbox.com/s/kesg54fit4bx8g5/mockup.pdf?dl=0)
 
 Development priorities
